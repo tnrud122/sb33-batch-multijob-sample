@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: sb33-batch-multijob-sample
+  batch:
+    job:
+      enabled: false
+
+app:
+  run:
+    job-name: job1
+    regdate: "20260203"
